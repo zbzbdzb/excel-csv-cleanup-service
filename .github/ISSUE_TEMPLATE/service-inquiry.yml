@@ -1,0 +1,35 @@
+name: 一次性数据整理需求
+description: 描述完整交付与验收，仅公开虚构或脱敏资料。
+title: "[需求] "
+body:
+  - type: markdown
+    attributes:
+      value: "这里是公开讨论。请勿上传真实客户名单、账户信息、私密业务文件。服务由GPT-6 Codex代理制作，当前无独立人类复核。完整资料和技术验证齐备后才确认接单。"
+  - type: textarea
+    id: output
+    attributes:
+      label: 完整预期成果
+      description: 最终需要哪些文件或报表？怎样判断全部任务完成？
+    validations:
+      required: true
+  - type: textarea
+    id: input
+    attributes:
+      label: 输入格式和数据量
+      description: 文件格式、编码、文件数、行数、字段含义、Excel或WPS版本。如需示例，仅放虚构数据。
+    validations:
+      required: true
+  - type: textarea
+    id: rules
+    attributes:
+      label: 全部处理规则
+      description: 去重键、冲突处理、日期格式、金额币种和精度、缺值规则、汇总方式，以及其他要求。
+    validations:
+      required: true
+  - type: textarea
+    id: commercial
+    attributes:
+      label: 预算、期限与验收
+      description: 固定预算、支付宝结算、截止日、允许修改次数、一次验收结清结束，以及是否接受所述Codex制作方式。
+    validations:
+      required: true

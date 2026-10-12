@@ -1,0 +1,2 @@
+﻿source,source_row,order_id,order_date,shop,amount,reason
+shop-b.csv,2,0001,2026-10-01,演示店A,100.00,标准化后完全重复；保留第一条
